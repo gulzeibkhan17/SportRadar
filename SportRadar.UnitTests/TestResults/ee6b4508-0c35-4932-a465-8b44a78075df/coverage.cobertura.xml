@@ -1,0 +1,738 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<coverage line-rate="0.6939" branch-rate="0.6785" version="1.9" timestamp="1761776895" lines-covered="127" lines-valid="183" branches-covered="19" branches-valid="28">
+  <sources>
+    <source>D:\Tech_Test\New test Sports\Sports V1\SportRadar\</source>
+  </sources>
+  <packages>
+    <package name="SportRadar.API" line-rate="0.4456" branch-rate="0.4" complexity="17">
+      <classes>
+        <class name="Program" filename="SportRadar.API\Program.cs" line-rate="0" branch-rate="0" complexity="2">
+          <methods>
+            <method name="&lt;Main&gt;$" signature="(System.String[])" line-rate="0" branch-rate="0" complexity="2">
+              <lines>
+                <line number="4" hits="0" branch="False" />
+                <line number="7" hits="0" branch="False" />
+                <line number="9" hits="0" branch="False" />
+                <line number="10" hits="0" branch="False" />
+                <line number="12" hits="0" branch="True" condition-coverage="0% (0/2)">
+                  <conditions>
+                    <condition number="51" type="jump" coverage="0%" />
+                  </conditions>
+                </line>
+                <line number="13" hits="0" branch="False" />
+                <line number="14" hits="0" branch="False" />
+                <line number="15" hits="0" branch="False" />
+                <line number="16" hits="0" branch="False" />
+                <line number="18" hits="0" branch="False" />
+                <line number="20" hits="0" branch="False" />
+                <line number="22" hits="0" branch="False" />
+                <line number="24" hits="0" branch="False" />
+              </lines>
+            </method>
+          </methods>
+          <lines>
+            <line number="4" hits="0" branch="False" />
+            <line number="7" hits="0" branch="False" />
+            <line number="9" hits="0" branch="False" />
+            <line number="10" hits="0" branch="False" />
+            <line number="12" hits="0" branch="True" condition-coverage="0% (0/2)">
+              <conditions>
+                <condition number="51" type="jump" coverage="0%" />
+              </conditions>
+            </line>
+            <line number="13" hits="0" branch="False" />
+            <line number="14" hits="0" branch="False" />
+            <line number="15" hits="0" branch="False" />
+            <line number="16" hits="0" branch="False" />
+            <line number="18" hits="0" branch="False" />
+            <line number="20" hits="0" branch="False" />
+            <line number="22" hits="0" branch="False" />
+            <line number="24" hits="0" branch="False" />
+          </lines>
+        </class>
+        <class name="SportRadar.API.Middlewares.ExceptionMiddleware" filename="SportRadar.API\Middlewares\ExceptionMiddleware.cs" line-rate="1" branch-rate="1" complexity="1">
+          <methods>
+            <method name=".ctor" signature="(Microsoft.AspNetCore.Http.RequestDelegate,Microsoft.Extensions.Logging.ILogger`1&lt;SportRadar.API.Middlewares.ExceptionMiddleware&gt;)" line-rate="1" branch-rate="1" complexity="1">
+              <lines>
+                <line number="11" hits="1" branch="False" />
+                <line number="12" hits="1" branch="False" />
+                <line number="13" hits="1" branch="False" />
+                <line number="14" hits="1" branch="False" />
+                <line number="15" hits="1" branch="False" />
+              </lines>
+            </method>
+          </methods>
+          <lines>
+            <line number="11" hits="1" branch="False" />
+            <line number="12" hits="1" branch="False" />
+            <line number="13" hits="1" branch="False" />
+            <line number="14" hits="1" branch="False" />
+            <line number="15" hits="1" branch="False" />
+          </lines>
+        </class>
+        <class name="SportRadar.API.Middlewares.ExceptionMiddleware/&lt;InvokeAsync&gt;d__3" filename="SportRadar.API\Middlewares\ExceptionMiddleware.cs" line-rate="0.9411" branch-rate="1" complexity="1">
+          <methods>
+            <method name="MoveNext" signature="()" line-rate="0.9411" branch-rate="1" complexity="1">
+              <lines>
+                <line number="18" hits="1" branch="False" />
+                <line number="20" hits="1" branch="False" />
+                <line number="21" hits="1" branch="False" />
+                <line number="22" hits="0" branch="False" />
+                <line number="23" hits="1" branch="False" />
+                <line number="24" hits="1" branch="False" />
+                <line number="25" hits="1" branch="False" />
+                <line number="27" hits="1" branch="False" />
+                <line number="28" hits="1" branch="False" />
+                <line number="29" hits="1" branch="False" />
+                <line number="30" hits="1" branch="False" />
+                <line number="31" hits="1" branch="False" />
+                <line number="33" hits="1" branch="False" />
+                <line number="34" hits="1" branch="False" />
+                <line number="35" hits="1" branch="False" />
+                <line number="36" hits="1" branch="False" />
+                <line number="37" hits="1" branch="False" />
+              </lines>
+            </method>
+          </methods>
+          <lines>
+            <line number="18" hits="1" branch="False" />
+            <line number="20" hits="1" branch="False" />
+            <line number="21" hits="1" branch="False" />
+            <line number="22" hits="0" branch="False" />
+            <line number="23" hits="1" branch="False" />
+            <line number="24" hits="1" branch="False" />
+            <line number="25" hits="1" branch="False" />
+            <line number="27" hits="1" branch="False" />
+            <line number="28" hits="1" branch="False" />
+            <line number="29" hits="1" branch="False" />
+            <line number="30" hits="1" branch="False" />
+            <line number="31" hits="1" branch="False" />
+            <line number="33" hits="1" branch="False" />
+            <line number="34" hits="1" branch="False" />
+            <line number="35" hits="1" branch="False" />
+            <line number="36" hits="1" branch="False" />
+            <line number="37" hits="1" branch="False" />
+          </lines>
+        </class>
+        <class name="SportRadar.API.Filters.ValidateModelAttribute" filename="SportRadar.API\Filters\ValidateModelAttribute.cs" line-rate="0" branch-rate="0" complexity="4">
+          <methods>
+            <method name="OnActionExecuting" signature="(Microsoft.AspNetCore.Mvc.Filters.ActionExecutingContext)" line-rate="0" branch-rate="0" complexity="4">
+              <lines>
+                <line number="9" hits="0" branch="False" />
+                <line number="10" hits="0" branch="True" condition-coverage="0% (0/2)">
+                  <conditions>
+                    <condition number="17" type="jump" coverage="0%" />
+                  </conditions>
+                </line>
+                <line number="11" hits="0" branch="False" />
+                <line number="12" hits="0" branch="False" />
+                <line number="13" hits="0" branch="True" condition-coverage="0% (0/2)">
+                  <conditions>
+                    <condition number="8" type="jump" coverage="0%" />
+                  </conditions>
+                </line>
+                <line number="14" hits="0" branch="False" />
+                <line number="15" hits="0" branch="False" />
+                <line number="16" hits="0" branch="False" />
+                <line number="17" hits="0" branch="False" />
+                <line number="18" hits="0" branch="False" />
+                <line number="20" hits="0" branch="False" />
+                <line number="21" hits="0" branch="False" />
+                <line number="22" hits="0" branch="False" />
+              </lines>
+            </method>
+          </methods>
+          <lines>
+            <line number="9" hits="0" branch="False" />
+            <line number="10" hits="0" branch="True" condition-coverage="0% (0/2)">
+              <conditions>
+                <condition number="17" type="jump" coverage="0%" />
+              </conditions>
+            </line>
+            <line number="11" hits="0" branch="False" />
+            <line number="12" hits="0" branch="False" />
+            <line number="13" hits="0" branch="True" condition-coverage="0% (0/2)">
+              <conditions>
+                <condition number="8" type="jump" coverage="0%" />
+              </conditions>
+            </line>
+            <line number="14" hits="0" branch="False" />
+            <line number="15" hits="0" branch="False" />
+            <line number="16" hits="0" branch="False" />
+            <line number="17" hits="0" branch="False" />
+            <line number="18" hits="0" branch="False" />
+            <line number="20" hits="0" branch="False" />
+            <line number="21" hits="0" branch="False" />
+            <line number="22" hits="0" branch="False" />
+          </lines>
+        </class>
+        <class name="SportRadar.API.Extensions.DataSeeder/&lt;SeedInitialBetsAsync&gt;d__0" filename="SportRadar.API\Extensions\DataSeeder.cs" line-rate="1" branch-rate="1" complexity="4">
+          <methods>
+            <method name="MoveNext" signature="()" line-rate="1" branch-rate="1" complexity="4">
+              <lines>
+                <line number="9" hits="1" branch="False" />
+                <line number="10" hits="1" branch="False" />
+                <line number="12" hits="1" branch="False" />
+                <line number="13" hits="1" branch="False" />
+                <line number="14" hits="1" branch="False" />
+                <line number="15" hits="1" branch="False" />
+                <line number="17" hits="202" branch="True" condition-coverage="100% (2/2)">
+                  <conditions>
+                    <condition number="592" type="jump" coverage="100%" />
+                  </conditions>
+                </line>
+                <line number="18" hits="100" branch="False" />
+                <line number="19" hits="100" branch="True" condition-coverage="100% (2/2)">
+                  <conditions>
+                    <condition number="420" type="jump" coverage="100%" />
+                  </conditions>
+                </line>
+                <line number="20" hits="100" branch="False" />
+                <line number="21" hits="100" branch="False" />
+                <line number="22" hits="100" branch="False" />
+                <line number="23" hits="100" branch="False" />
+                <line number="24" hits="100" branch="False" />
+                <line number="25" hits="100" branch="False" />
+                <line number="26" hits="100" branch="False" />
+                <line number="27" hits="100" branch="False" />
+                <line number="29" hits="100" branch="False" />
+                <line number="30" hits="100" branch="False" />
+                <line number="31" hits="1" branch="False" />
+              </lines>
+            </method>
+          </methods>
+          <lines>
+            <line number="9" hits="1" branch="False" />
+            <line number="10" hits="1" branch="False" />
+            <line number="12" hits="1" branch="False" />
+            <line number="13" hits="1" branch="False" />
+            <line number="14" hits="1" branch="False" />
+            <line number="15" hits="1" branch="False" />
+            <line number="17" hits="202" branch="True" condition-coverage="100% (2/2)">
+              <conditions>
+                <condition number="592" type="jump" coverage="100%" />
+              </conditions>
+            </line>
+            <line number="18" hits="100" branch="False" />
+            <line number="19" hits="100" branch="True" condition-coverage="100% (2/2)">
+              <conditions>
+                <condition number="420" type="jump" coverage="100%" />
+              </conditions>
+            </line>
+            <line number="20" hits="100" branch="False" />
+            <line number="21" hits="100" branch="False" />
+            <line number="22" hits="100" branch="False" />
+            <line number="23" hits="100" branch="False" />
+            <line number="24" hits="100" branch="False" />
+            <line number="25" hits="100" branch="False" />
+            <line number="26" hits="100" branch="False" />
+            <line number="27" hits="100" branch="False" />
+            <line number="29" hits="100" branch="False" />
+            <line number="30" hits="100" branch="False" />
+            <line number="31" hits="1" branch="False" />
+          </lines>
+        </class>
+        <class name="SportRadar.API.DependencyInjection.ServiceRegistration" filename="SportRadar.API\DependencyInjection\ServiceRegistration.cs" line-rate="0" branch-rate="1" complexity="1">
+          <methods>
+            <method name="AddSportradarDependencies" signature="(Microsoft.Extensions.DependencyInjection.IServiceCollection)" line-rate="0" branch-rate="1" complexity="1">
+              <lines>
+                <line number="10" hits="0" branch="False" />
+                <line number="12" hits="0" branch="False" />
+                <line number="13" hits="0" branch="False" />
+                <line number="16" hits="0" branch="False" />
+                <line number="19" hits="0" branch="False" />
+                <line number="22" hits="0" branch="False" />
+                <line number="23" hits="0" branch="False" />
+                <line number="25" hits="0" branch="False" />
+                <line number="26" hits="0" branch="False" />
+              </lines>
+            </method>
+          </methods>
+          <lines>
+            <line number="10" hits="0" branch="False" />
+            <line number="12" hits="0" branch="False" />
+            <line number="13" hits="0" branch="False" />
+            <line number="16" hits="0" branch="False" />
+            <line number="19" hits="0" branch="False" />
+            <line number="22" hits="0" branch="False" />
+            <line number="23" hits="0" branch="False" />
+            <line number="25" hits="0" branch="False" />
+            <line number="26" hits="0" branch="False" />
+          </lines>
+        </class>
+        <class name="SportRadar.API.Controllers.BetsController" filename="SportRadar.API\Controllers\BetsController.cs" line-rate="0" branch-rate="1" complexity="1">
+          <methods>
+            <method name=".ctor" signature="(SportRadar.Application.Interfaces.IBetProcessorService,Microsoft.Extensions.Logging.ILogger`1&lt;SportRadar.API.Controllers.BetsController&gt;)" line-rate="0" branch-rate="1" complexity="1">
+              <lines>
+                <line number="22" hits="0" branch="False" />
+                <line number="23" hits="0" branch="False" />
+                <line number="24" hits="0" branch="False" />
+                <line number="25" hits="0" branch="False" />
+                <line number="26" hits="0" branch="False" />
+              </lines>
+            </method>
+          </methods>
+          <lines>
+            <line number="22" hits="0" branch="False" />
+            <line number="23" hits="0" branch="False" />
+            <line number="24" hits="0" branch="False" />
+            <line number="25" hits="0" branch="False" />
+            <line number="26" hits="0" branch="False" />
+          </lines>
+        </class>
+        <class name="SportRadar.API.Controllers.BetsController/&lt;AddBet&gt;d__3" filename="SportRadar.API\Controllers\BetsController.cs" line-rate="0" branch-rate="1" complexity="1">
+          <methods>
+            <method name="MoveNext" signature="()" line-rate="0" branch-rate="1" complexity="1">
+              <lines>
+                <line number="30" hits="0" branch="False" />
+                <line number="31" hits="0" branch="False" />
+                <line number="32" hits="0" branch="False" />
+                <line number="33" hits="0" branch="False" />
+                <line number="34" hits="0" branch="False" />
+              </lines>
+            </method>
+          </methods>
+          <lines>
+            <line number="30" hits="0" branch="False" />
+            <line number="31" hits="0" branch="False" />
+            <line number="32" hits="0" branch="False" />
+            <line number="33" hits="0" branch="False" />
+            <line number="34" hits="0" branch="False" />
+          </lines>
+        </class>
+        <class name="SportRadar.API.Controllers.BetsController/&lt;Shutdown&gt;d__5" filename="SportRadar.API\Controllers\BetsController.cs" line-rate="0" branch-rate="1" complexity="1">
+          <methods>
+            <method name="MoveNext" signature="()" line-rate="0" branch-rate="1" complexity="1">
+              <lines>
+                <line number="41" hits="0" branch="False" />
+                <line number="42" hits="0" branch="False" />
+                <line number="43" hits="0" branch="False" />
+                <line number="44" hits="0" branch="False" />
+              </lines>
+            </method>
+          </methods>
+          <lines>
+            <line number="41" hits="0" branch="False" />
+            <line number="42" hits="0" branch="False" />
+            <line number="43" hits="0" branch="False" />
+            <line number="44" hits="0" branch="False" />
+          </lines>
+        </class>
+        <class name="SportRadar.API.Controllers.BetsController/&lt;Summary&gt;d__4" filename="SportRadar.API\Controllers\BetsController.cs" line-rate="0" branch-rate="1" complexity="1">
+          <methods>
+            <method name="MoveNext" signature="()" line-rate="0" branch-rate="1" complexity="1">
+              <lines>
+                <line number="37" hits="0" branch="False" />
+              </lines>
+            </method>
+          </methods>
+          <lines>
+            <line number="37" hits="0" branch="False" />
+          </lines>
+        </class>
+      </classes>
+    </package>
+    <package name="SportRadar.Application" line-rate="0.9365000000000001" branch-rate="0.6666" complexity="24">
+      <classes>
+        <class name="SportRadar.Application.Services.BetProcessorService" filename="SportRadar.Application\Services\BetProcessorService.cs" line-rate="1" branch-rate="1" complexity="3">
+          <methods>
+            <method name="AddBetAsync" signature="(SportRadar.Domain.Entities.Bet)" line-rate="1" branch-rate="1" complexity="1">
+              <lines>
+                <line number="26" hits="102" branch="False" />
+                <line number="27" hits="102" branch="False" />
+                <line number="28" hits="102" branch="False" />
+                <line number="29" hits="102" branch="False" />
+              </lines>
+            </method>
+            <method name="RandomStatus" signature="()" line-rate="1" branch-rate="1" complexity="1">
+              <lines>
+                <line number="46" hits="12" branch="False" />
+                <line number="47" hits="12" branch="False" />
+                <line number="48" hits="12" branch="False" />
+                <line number="49" hits="12" branch="False" />
+              </lines>
+            </method>
+            <method name=".ctor" signature="(SportRadar.Application.Interfaces.IGenericRepository`1&lt;SportRadar.Domain.Entities.Bet&gt;)" line-rate="1" branch-rate="1" complexity="1">
+              <lines>
+                <line number="15" hits="4" branch="False" />
+                <line number="16" hits="4" branch="False" />
+                <line number="17" hits="4" branch="False" />
+                <line number="19" hits="4" branch="False" />
+                <line number="20" hits="4" branch="False" />
+                <line number="21" hits="4" branch="False" />
+                <line number="22" hits="4" branch="False" />
+                <line number="23" hits="4" branch="False" />
+              </lines>
+            </method>
+          </methods>
+          <lines>
+            <line number="26" hits="102" branch="False" />
+            <line number="27" hits="102" branch="False" />
+            <line number="28" hits="102" branch="False" />
+            <line number="29" hits="102" branch="False" />
+            <line number="46" hits="12" branch="False" />
+            <line number="47" hits="12" branch="False" />
+            <line number="48" hits="12" branch="False" />
+            <line number="49" hits="12" branch="False" />
+            <line number="15" hits="4" branch="False" />
+            <line number="16" hits="4" branch="False" />
+            <line number="17" hits="4" branch="False" />
+            <line number="19" hits="4" branch="False" />
+            <line number="20" hits="4" branch="False" />
+            <line number="21" hits="4" branch="False" />
+            <line number="22" hits="4" branch="False" />
+            <line number="23" hits="4" branch="False" />
+          </lines>
+        </class>
+        <class name="SportRadar.Application.Services.BetProcessorService/&lt;&gt;c" filename="SportRadar.Application\Services\BetProcessorService.cs" line-rate="1" branch-rate="1" complexity="10">
+          <methods>
+            <method name="&lt;GetSummaryAsync&gt;b__8_0" signature="(SportRadar.Domain.Entities.Bet)" line-rate="1" branch-rate="1" complexity="1">
+              <lines>
+                <line number="54" hits="15" branch="False" />
+              </lines>
+            </method>
+            <method name="&lt;GetSummaryAsync&gt;b__8_1" signature="(SportRadar.Domain.Entities.Bet)" line-rate="1" branch-rate="1" complexity="1">
+              <lines>
+                <line number="55" hits="15" branch="False" />
+              </lines>
+            </method>
+            <method name="&lt;GetSummaryAsync&gt;b__8_2" signature="(SportRadar.Domain.Entities.Bet)" line-rate="1" branch-rate="1" complexity="1">
+              <lines>
+                <line number="56" hits="15" branch="False" />
+              </lines>
+            </method>
+            <method name="&lt;GetSummaryAsync&gt;b__8_3" signature="(System.Linq.IGrouping`2&lt;System.String,SportRadar.Domain.Entities.Bet&gt;)" line-rate="1" branch-rate="1" complexity="1">
+              <lines>
+                <line number="57" hits="19" branch="False" />
+              </lines>
+            </method>
+            <method name="&lt;GetSummaryAsync&gt;b__8_4" signature="(&lt;&gt;f__AnonymousType0`2&lt;System.String,System.Double&gt;)" line-rate="1" branch-rate="1" complexity="1">
+              <lines>
+                <line number="58" hits="14" branch="False" />
+              </lines>
+            </method>
+            <method name="&lt;GetSummaryAsync&gt;b__8_5" signature="(SportRadar.Domain.Entities.Bet)" line-rate="1" branch-rate="1" complexity="1">
+              <lines>
+                <line number="59" hits="15" branch="False" />
+              </lines>
+            </method>
+            <method name="&lt;GetSummaryAsync&gt;b__8_6" signature="(System.Linq.IGrouping`2&lt;System.String,SportRadar.Domain.Entities.Bet&gt;)" line-rate="1" branch-rate="1" complexity="1">
+              <lines>
+                <line number="60" hits="19" branch="False" />
+              </lines>
+            </method>
+            <method name="&lt;GetSummaryAsync&gt;b__8_7" signature="(&lt;&gt;f__AnonymousType1`2&lt;System.String,System.Double&gt;)" line-rate="1" branch-rate="1" complexity="1">
+              <lines>
+                <line number="61" hits="14" branch="False" />
+              </lines>
+            </method>
+            <method name="&lt;GetSummaryAsync&gt;b__8_10" signature="(&lt;&gt;f__AnonymousType0`2&lt;System.String,System.Double&gt;)" line-rate="1" branch-rate="1" complexity="1">
+              <lines>
+                <line number="68" hits="8" branch="False" />
+              </lines>
+            </method>
+            <method name="&lt;GetSummaryAsync&gt;b__8_11" signature="(&lt;&gt;f__AnonymousType1`2&lt;System.String,System.Double&gt;)" line-rate="1" branch-rate="1" complexity="1">
+              <lines>
+                <line number="70" hits="8" branch="False" />
+              </lines>
+            </method>
+          </methods>
+          <lines>
+            <line number="54" hits="15" branch="False" />
+            <line number="55" hits="15" branch="False" />
+            <line number="56" hits="15" branch="False" />
+            <line number="57" hits="19" branch="False" />
+            <line number="58" hits="14" branch="False" />
+            <line number="59" hits="15" branch="False" />
+            <line number="60" hits="19" branch="False" />
+            <line number="61" hits="14" branch="False" />
+            <line number="68" hits="8" branch="False" />
+            <line number="70" hits="8" branch="False" />
+          </lines>
+        </class>
+        <class name="SportRadar.Application.Services.BetProcessorService/&lt;GetSummaryAsync&gt;d__8" filename="SportRadar.Application\Services\BetProcessorService.cs" line-rate="1" branch-rate="1" complexity="1">
+          <methods>
+            <method name="MoveNext" signature="()" line-rate="1" branch-rate="1" complexity="1">
+              <lines>
+                <line number="52" hits="5" branch="False" />
+                <line number="53" hits="5" branch="False" />
+                <line number="63" hits="5" branch="False" />
+                <line number="64" hits="5" branch="False" />
+                <line number="65" hits="5" branch="False" />
+                <line number="66" hits="5" branch="False" />
+                <line number="67" hits="5" branch="False" />
+                <line number="69" hits="5" branch="False" />
+                <line number="71" hits="5" branch="False" />
+                <line number="72" hits="5" branch="False" />
+              </lines>
+            </method>
+          </methods>
+          <lines>
+            <line number="52" hits="5" branch="False" />
+            <line number="53" hits="5" branch="False" />
+            <line number="63" hits="5" branch="False" />
+            <line number="64" hits="5" branch="False" />
+            <line number="65" hits="5" branch="False" />
+            <line number="66" hits="5" branch="False" />
+            <line number="67" hits="5" branch="False" />
+            <line number="69" hits="5" branch="False" />
+            <line number="71" hits="5" branch="False" />
+            <line number="72" hits="5" branch="False" />
+          </lines>
+        </class>
+        <class name="SportRadar.Application.Services.BetProcessorService/&lt;ProcessLoopAsync&gt;d__6" filename="SportRadar.Application\Services\BetProcessorService.cs" line-rate="1" branch-rate="1" complexity="4">
+          <methods>
+            <method name="MoveNext" signature="()" line-rate="1" branch-rate="1" complexity="4">
+              <lines>
+                <line number="32" hits="4" branch="False" />
+                <line number="33" hits="68" branch="True" condition-coverage="100% (2/2)">
+                  <conditions>
+                    <condition number="442" type="jump" coverage="100%" />
+                  </conditions>
+                </line>
+                <line number="34" hits="67" branch="False" />
+                <line number="35" hits="67" branch="True" condition-coverage="100% (2/2)">
+                  <conditions>
+                    <condition number="70" type="jump" coverage="100%" />
+                  </conditions>
+                </line>
+                <line number="36" hits="13" branch="False" />
+                <line number="37" hits="13" branch="False" />
+                <line number="38" hits="12" branch="False" />
+                <line number="39" hits="12" branch="False" />
+                <line number="40" hits="12" branch="False" />
+                <line number="41" hits="54" branch="False" />
+                <line number="42" hits="64" branch="False" />
+                <line number="43" hits="1" branch="False" />
+              </lines>
+            </method>
+          </methods>
+          <lines>
+            <line number="32" hits="4" branch="False" />
+            <line number="33" hits="68" branch="True" condition-coverage="100% (2/2)">
+              <conditions>
+                <condition number="442" type="jump" coverage="100%" />
+              </conditions>
+            </line>
+            <line number="34" hits="67" branch="False" />
+            <line number="35" hits="67" branch="True" condition-coverage="100% (2/2)">
+              <conditions>
+                <condition number="70" type="jump" coverage="100%" />
+              </conditions>
+            </line>
+            <line number="36" hits="13" branch="False" />
+            <line number="37" hits="13" branch="False" />
+            <line number="38" hits="12" branch="False" />
+            <line number="39" hits="12" branch="False" />
+            <line number="40" hits="12" branch="False" />
+            <line number="41" hits="54" branch="False" />
+            <line number="42" hits="64" branch="False" />
+            <line number="43" hits="1" branch="False" />
+          </lines>
+        </class>
+        <class name="SportRadar.Application.Services.BetProcessorService/&lt;ShutdownAsync&gt;d__9" filename="SportRadar.Application\Services\BetProcessorService.cs" line-rate="1" branch-rate="1" complexity="1">
+          <methods>
+            <method name="MoveNext" signature="()" line-rate="1" branch-rate="1" complexity="1">
+              <lines>
+                <line number="75" hits="1" branch="False" />
+                <line number="76" hits="1" branch="False" />
+                <line number="77" hits="1" branch="False" />
+                <line number="78" hits="1" branch="False" />
+                <line number="79" hits="1" branch="False" />
+              </lines>
+            </method>
+          </methods>
+          <lines>
+            <line number="75" hits="1" branch="False" />
+            <line number="76" hits="1" branch="False" />
+            <line number="77" hits="1" branch="False" />
+            <line number="78" hits="1" branch="False" />
+            <line number="79" hits="1" branch="False" />
+          </lines>
+        </class>
+        <class name="SportRadar.Application.Services.InMemoryRepository`1" filename="SportRadar.Application\Services\InMemoryRepository.cs" line-rate="0.6" branch-rate="0" complexity="5">
+          <methods>
+            <method name="AddAsync" signature="(T)" line-rate="1" branch-rate="1" complexity="1">
+              <lines>
+                <line number="11" hits="12" branch="False" />
+                <line number="12" hits="12" branch="False" />
+                <line number="13" hits="12" branch="False" />
+                <line number="14" hits="12" branch="False" />
+              </lines>
+            </method>
+            <method name="GetAllAsync" signature="()" line-rate="1" branch-rate="1" complexity="1">
+              <lines>
+                <line number="16" hits="5" branch="False" />
+              </lines>
+            </method>
+            <method name="ClearAsync" signature="()" line-rate="0" branch-rate="0" complexity="2">
+              <lines>
+                <line number="19" hits="0" branch="False" />
+                <line number="20" hits="0" branch="True" condition-coverage="0% (0/2)">
+                  <conditions>
+                    <condition number="33" type="jump" coverage="0%" />
+                  </conditions>
+                </line>
+                <line number="21" hits="0" branch="False" />
+                <line number="22" hits="0" branch="False" />
+              </lines>
+            </method>
+            <method name=".ctor" signature="()" line-rate="1" branch-rate="1" complexity="1">
+              <lines>
+                <line number="8" hits="4" branch="False" />
+              </lines>
+            </method>
+          </methods>
+          <lines>
+            <line number="11" hits="12" branch="False" />
+            <line number="12" hits="12" branch="False" />
+            <line number="13" hits="12" branch="False" />
+            <line number="14" hits="12" branch="False" />
+            <line number="16" hits="5" branch="False" />
+            <line number="19" hits="0" branch="False" />
+            <line number="20" hits="0" branch="True" condition-coverage="0% (0/2)">
+              <conditions>
+                <condition number="33" type="jump" coverage="0%" />
+              </conditions>
+            </line>
+            <line number="21" hits="0" branch="False" />
+            <line number="22" hits="0" branch="False" />
+            <line number="8" hits="4" branch="False" />
+          </lines>
+        </class>
+      </classes>
+    </package>
+    <package name="SportRadar.Domain" line-rate="0.9642000000000001" branch-rate="0.9166" complexity="21">
+      <classes>
+        <class name="SportRadar.Domain.Entities.Bet" filename="Sportradar.Domain\Entities\Bet.cs" line-rate="0.9642000000000001" branch-rate="0.9166" complexity="21">
+          <methods>
+            <method name="get_Id" signature="()" line-rate="1" branch-rate="1" complexity="1">
+              <lines>
+                <line number="8" hits="106" branch="False" />
+              </lines>
+            </method>
+            <method name="get_Amount" signature="()" line-rate="1" branch-rate="1" complexity="1">
+              <lines>
+                <line number="9" hits="146" branch="False" />
+              </lines>
+            </method>
+            <method name="get_Odds" signature="()" line-rate="1" branch-rate="1" complexity="1">
+              <lines>
+                <line number="10" hits="127" branch="False" />
+              </lines>
+            </method>
+            <method name="get_Client" signature="()" line-rate="1" branch-rate="1" complexity="1">
+              <lines>
+                <line number="11" hits="232" branch="False" />
+              </lines>
+            </method>
+            <method name="get_Event" signature="()" line-rate="1" branch-rate="1" complexity="1">
+              <lines>
+                <line number="12" hits="212" branch="False" />
+              </lines>
+            </method>
+            <method name="get_Market" signature="()" line-rate="1" branch-rate="1" complexity="1">
+              <lines>
+                <line number="13" hits="212" branch="False" />
+              </lines>
+            </method>
+            <method name="get_Selection" signature="()" line-rate="1" branch-rate="1" complexity="1">
+              <lines>
+                <line number="14" hits="212" branch="False" />
+              </lines>
+            </method>
+            <method name="get_Status" signature="()" line-rate="1" branch-rate="1" complexity="1">
+              <lines>
+                <line number="15" hits="174" branch="False" />
+              </lines>
+            </method>
+            <method name="UpdateStatus" signature="(SportRadar.Domain.Entities.BetStatus)" line-rate="1" branch-rate="1" complexity="8">
+              <lines>
+                <line number="26" hits="17" branch="False" />
+                <line number="27" hits="17" branch="True" condition-coverage="100% (8/8)">
+                  <conditions>
+                    <condition number="7" type="jump" coverage="100%" />
+                    <condition number="11" type="jump" coverage="100%" />
+                    <condition number="15" type="jump" coverage="100%" />
+                    <condition number="29" type="jump" coverage="100%" />
+                  </conditions>
+                </line>
+                <line number="28" hits="17" branch="False" />
+                <line number="29" hits="15" branch="False" />
+                <line number="30" hits="2" branch="False" />
+                <line number="31" hits="17" branch="False" />
+              </lines>
+            </method>
+            <method name="CalculateResult" signature="()" line-rate="0.8571" branch-rate="0.75" complexity="4">
+              <lines>
+                <line number="33" hits="31" branch="True" condition-coverage="75% (3/4)">
+                  <conditions>
+                    <condition number="14" type="switch" coverage="75%" />
+                  </conditions>
+                </line>
+                <line number="34" hits="31" branch="False" />
+                <line number="35" hits="21" branch="False" />
+                <line number="36" hits="9" branch="False" />
+                <line number="37" hits="0" branch="False" />
+                <line number="38" hits="1" branch="False" />
+                <line number="39" hits="31" branch="False" />
+              </lines>
+            </method>
+            <method name=".ctor" signature="(System.Int32,System.Double,System.Double,System.String,System.String,System.String,System.String)" line-rate="1" branch-rate="1" complexity="1">
+              <lines>
+                <line number="17" hits="106" branch="False" />
+                <line number="18" hits="106" branch="False" />
+                <line number="19" hits="106" branch="False" />
+                <line number="20" hits="318" branch="False" />
+                <line number="21" hits="424" branch="False" />
+                <line number="22" hits="106" branch="False" />
+                <line number="23" hits="106" branch="False" />
+              </lines>
+            </method>
+          </methods>
+          <lines>
+            <line number="8" hits="106" branch="False" />
+            <line number="9" hits="146" branch="False" />
+            <line number="10" hits="127" branch="False" />
+            <line number="11" hits="232" branch="False" />
+            <line number="12" hits="212" branch="False" />
+            <line number="13" hits="212" branch="False" />
+            <line number="14" hits="212" branch="False" />
+            <line number="15" hits="174" branch="False" />
+            <line number="26" hits="17" branch="False" />
+            <line number="27" hits="17" branch="True" condition-coverage="100% (8/8)">
+              <conditions>
+                <condition number="7" type="jump" coverage="100%" />
+                <condition number="11" type="jump" coverage="100%" />
+                <condition number="15" type="jump" coverage="100%" />
+                <condition number="29" type="jump" coverage="100%" />
+              </conditions>
+            </line>
+            <line number="28" hits="17" branch="False" />
+            <line number="29" hits="15" branch="False" />
+            <line number="30" hits="2" branch="False" />
+            <line number="31" hits="17" branch="False" />
+            <line number="33" hits="31" branch="True" condition-coverage="75% (3/4)">
+              <conditions>
+                <condition number="14" type="switch" coverage="75%" />
+              </conditions>
+            </line>
+            <line number="34" hits="31" branch="False" />
+            <line number="35" hits="21" branch="False" />
+            <line number="36" hits="9" branch="False" />
+            <line number="37" hits="0" branch="False" />
+            <line number="38" hits="1" branch="False" />
+            <line number="39" hits="31" branch="False" />
+            <line number="17" hits="106" branch="False" />
+            <line number="18" hits="106" branch="False" />
+            <line number="19" hits="106" branch="False" />
+            <line number="20" hits="318" branch="False" />
+            <line number="21" hits="424" branch="False" />
+            <line number="22" hits="106" branch="False" />
+            <line number="23" hits="106" branch="False" />
+          </lines>
+        </class>
+      </classes>
+    </package>
+  </packages>
+</coverage>
